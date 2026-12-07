@@ -2,12 +2,12 @@
   "version": "78.0.1",
   "versionCode": 8,
   "minimumVersionCode": 4,
-  "apkUrl": "https://github.com/rbyalfytwry896-ui/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk",
+  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk",
   "releaseNotes": "تحسينات للتطبيق",
   "sha256": "146c778a07787249ac7ffcc097857d9f863a3091b862f81bb85a11e8eceb772b",
   "size": 66547678,
   "apkUrls": {
-    "x86_64": "https://github.com/rbyalfytwry896-ui/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk"
+    "x86_64": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk"
   },
   "sha256ByAbi": {
     "x86_64": "146c778a07787249ac7ffcc097857d9f863a3091b862f81bb85a11e8eceb772b"
