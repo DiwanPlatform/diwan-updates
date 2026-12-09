@@ -1,18 +1,18 @@
 {
-  "version": "8.0.0",
-  "versionCode": 8,
+  "version": "8.0.1",
+  "versionCode": 9,
   "minimumVersionCode": 4,
-  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk",
-  "releaseNotes": "تحسينات للتطبيق",
-  "sha256": "146c778a07787249ac7ffcc097857d9f863a3091b862f81bb85a11e8eceb772b",
-  "size": 66547678,
+  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.0.1/Diwan_8.0.1-arm64-v8a-release.apk",
+  "releaseNotes": "تحسينات عامة للتطبيق",
+  "sha256": "7e9c2efa7f93bdfd46fda52479da315731a2b194f21cae963c9148f83ce5a181",
+  "size": 64024046,
   "apkUrls": {
-    "x86_64": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v78.0.1/app-x86_64-release.apk"
+    "arm64-v8a": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.0.1/Diwan_8.0.1-arm64-v8a-release.apk"
   },
   "sha256ByAbi": {
-    "x86_64": "146c778a07787249ac7ffcc097857d9f863a3091b862f81bb85a11e8eceb772b"
+    "arm64-v8a": "7e9c2efa7f93bdfd46fda52479da315731a2b194f21cae963c9148f83ce5a181"
   },
   "sizeByAbi": {
-    "x86_64": 66547678
+    "arm64-v8a": 64024046
   }
 }
