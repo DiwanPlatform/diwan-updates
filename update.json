@@ -14,5 +14,6 @@
   },
   "sizeByAbi": {
     "arm64-v8a": 64024046
-  }
+  },
+  "forceUpdate": true
 }
