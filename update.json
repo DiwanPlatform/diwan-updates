@@ -1,6 +1,6 @@
 {
-  "version": "8.2.2",
-  "versionCode": 11,
+  "version": "8.2.1",
+  "versionCode": 12,
   "minimumVersionCode": 9,
   "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2.arm64-v8a-release.apk",
   "releaseNotes": "تم إضافة ميزة حفظ تقدم إنهاء قراءة الكِتاب والعلامات المرجعية وتم إضافة حفظ آخر صفحة قرأتها",
