@@ -1,19 +1,19 @@
 {
-  "version": "8.2.2",
-  "versionCode": 10,
+  "version": "8.3.2",
+  "versionCode": 11,
   "minimumVersionCode": 8,
-  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2arm64-v8a-release.apk",
-  "releaseNotes": "- حفظ آخر صفحة وصل إليها القارئ، مع إمكانية متابعة القراءة من الموضع الذي توقف عنده.\n- إضافة العلامات المرجعية لحفظ الصفحات المهمة والرجوع إليها بسهولة.\n- إضافة شريط تقدم يوضح مدى إنجاز قراءة الكتاب.\n- إصلاحات وتحسينات عامة لتعزيز استقرار التطبيق وتجربة الاستخدام.",
-  "sha256": "76a75801757e7a3de3cc5f0c823e67e59daefa9bfaf8e42a4ff71cccb8733f27",
-  "size": 66977438,
+  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.3.2/Diwan8.3.2arm64-v8a-release.apk",
+  "releaseNotes": "إجراء تحسينات وإصلاحات لبعض المشاكل في التطبيق",
+  "sha256": "07fc30c5f7f3cf626415af63cc04b5ef7731de1652cb59f06371554899353cf3",
+  "size": 66977502,
   "apkUrls": {
-    "arm64-v8a": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2arm64-v8a-release.apk"
+    "arm64-v8a": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.3.2/Diwan8.3.2arm64-v8a-release.apk"
   },
   "sha256ByAbi": {
-    "arm64-v8a": "76a75801757e7a3de3cc5f0c823e67e59daefa9bfaf8e42a4ff71cccb8733f27"
+    "arm64-v8a": "07fc30c5f7f3cf626415af63cc04b5ef7731de1652cb59f06371554899353cf3"
   },
   "sizeByAbi": {
-    "arm64-v8a": 66977438
+    "arm64-v8a": 66977502
   },
   "forceUpdate": true
 }
