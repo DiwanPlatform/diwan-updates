@@ -1,19 +1,19 @@
 {
-  "version": "8.2.1",
-  "versionCode": 9,
-  "minimumVersionCode": 8,
-  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.1/Diwan8.2.1arm64-v8a-release.apk",
-  "releaseNotes": "تم إضافة المحفظة لحفظ البيانات الشخصية وكذلك تم إضافة الكاميرا في المحادثة المباشرة في المساعد وتم إجراء إصلاحات عامة للتطبيق",
-  "sha256": "18a26eb44380eed3127b60a3a0aa5033dc42194e7f948d10ec90277f62252e07",
-  "size": 66752585,
+  "version": "8.2.2",
+  "versionCode": 10,
+  "minimumVersionCode": 9,
+  "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2.arm64-v8a-release.apk",
+  "releaseNotes": "تم إضافة إمكانية حفظ تقدم القراءة والعلامات المرجعية ونسبة تقدم إنهاء قراءة الكتاب",
+  "sha256": "6d83015a56dcfa5d8d2a7e24f75abada6ab75d4d44fdf0895d578e9d8eebd313",
+  "size": 66977438,
   "apkUrls": {
-    "arm64-v8a": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.1/Diwan8.2.1arm64-v8a-release.apk"
+    "arm64-v8a": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2.arm64-v8a-release.apk"
   },
   "sha256ByAbi": {
-    "arm64-v8a": "18a26eb44380eed3127b60a3a0aa5033dc42194e7f948d10ec90277f62252e07"
+    "arm64-v8a": "6d83015a56dcfa5d8d2a7e24f75abada6ab75d4d44fdf0895d578e9d8eebd313"
   },
   "sizeByAbi": {
-    "arm64-v8a": 66752585
+    "arm64-v8a": 66977438
   },
   "forceUpdate": true
 }
