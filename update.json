@@ -1,9 +1,9 @@
 {
   "version": "8.2.2",
-  "versionCode": 10,
+  "versionCode": 11,
   "minimumVersionCode": 9,
   "apkUrl": "https://github.com/DiwanPlatform/diwan-updates/releases/download/v8.2.2/Diwan.8.2.2.arm64-v8a-release.apk",
-  "releaseNotes": "تم إضافة إمكانية حفظ تقدم القراءة والعلامات المرجعية ونسبة تقدم إنهاء قراءة الكتاب",
+  "releaseNotes": "تم إضافة ميزة حفظ تقدم إنهاء قراءة الكِتاب والعلامات المرجعية وتم إضافة حفظ آخر صفحة قرأتها",
   "sha256": "6d83015a56dcfa5d8d2a7e24f75abada6ab75d4d44fdf0895d578e9d8eebd313",
   "size": 66977438,
   "apkUrls": {
